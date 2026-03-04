@@ -1,0 +1,61 @@
+/* .header{
+    background-image: url(./bg-icecream.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+
+body{
+    overflow-x: hidden;
+}
+   
+    
+   
+
+
+.logo{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+    
+}
+
+
+
+.cone{
+    background-color: transparent;
+    transition: all 2s;
+    cursor: pointer;
+    
+}
+
+.cone:hover{
+    background-color: beige;
+    transform: scale(1.1);
+     border: 1px solid rgb(247, 136, 173);
+}
+
+.box{
+    background-color: transparent;
+    transition: all 2s;
+    cursor: pointer;
+}
+
+.box:hover{
+    background-color: pink;
+    transform: scale(1.1);
+    border: 1px solid rgb(247, 136, 173);
+}
+
+.hero{
+    position: relative;
+    top:-500px;
+    
+}
+
+.foot{
+    background-image: url(./bg-footer.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
